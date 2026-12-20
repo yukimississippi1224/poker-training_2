@@ -1,0 +1,237 @@
+{
+ "version": 1,
+ "note": "6-max 100bb cash approximations, hand-entered, NOT solver-verified. r=raise range, c=call range, token 'HAND:freq'.",
+ "spots": [
+  {
+   "id": "rfi-utg",
+   "kind": "rfi",
+   "hero": "UTG",
+   "open": 2.5,
+   "r": "66+,55:0.8,44:0.7,33:0.6,22:0.6,AKs-ATs,A9s:0.6,A8s:0.3,A5s-A4s,A3s-A2s:0.5,KQs-KTs,K9s:0.4,QJs-QTs,Q9s:0.2,JTs,J9s:0.2,T9s,98s:0.7,87s:0.5,76s:0.4,65s:0.3,54s:0.2,AKo-AQo,AJo:0.9,ATo:0.3,KQo:0.8,KJo:0.2,A9s:0.8,A8s:0.5,98s:0.9,87s:0.7,76s:0.6,65s:0.5,54s:0.4,K9s:0.6,Q9s:0.4,J9s:0.4,ATo:0.5,KJo:0.4,QJo:0.2"
+  },
+  {
+   "id": "rfi-hj",
+   "kind": "rfi",
+   "hero": "HJ",
+   "open": 2.5,
+   "r": "44+,33:0.7,22:0.6,AKs-A8s,A7s:0.6,A6s:0.4,A5s-A4s,A3s:0.8,A2s:0.7,KQs-K9s,K8s:0.3,QJs-Q9s,JTs,J9s:0.6,T9s,T8s:0.2,98s,97s:0.2,87s,76s:0.7,65s:0.5,54s:0.4,AKo-ATo,A9o:0.2,KQo,KJo:0.7,KTo:0.2,QJo:0.5"
+  },
+  {
+   "id": "rfi-co",
+   "kind": "rfi",
+   "hero": "CO",
+   "open": 2.5,
+   "r": "22+,AKs-A2s,KQs-K8s,K7s:0.6,K6s:0.4,K5s:0.3,QJs-Q8s,Q7s:0.3,JTs-J8s,J7s:0.2,T9s-T8s,T7s:0.3,98s-97s,96s:0.2,87s-86s,76s,75s:0.4,65s,64s:0.3,54s,53s:0.2,AKo-ATo,A9o:0.7,A8o:0.3,KQo-KTo,K9o:0.3,QJo-QTo,Q9o:0.2,JTo,J9o:0.2,T9o:0.2"
+  },
+  {
+   "id": "rfi-btn",
+   "kind": "rfi",
+   "hero": "BTN",
+   "open": 2.5,
+   "r": "22+,AKs-A2s,KQs-K2s,QJs-Q5s,Q4s:0.6,Q3s:0.4,Q2s:0.3,JTs-J6s,J5s:0.5,J4s:0.3,T9s-T6s,T5s:0.3,98s-96s,95s:0.3,87s-85s,84s:0.2,76s-74s,65s-64s,63s:0.2,54s-53s,43s:0.5,AKo-A8o,A7o:0.8,A6o:0.6,A5o:0.8,A4o:0.6,A3o:0.5,A2o:0.4,KQo-K9o,K8o:0.6,K7o:0.4,K6o:0.3,QJo-Q9o,Q8o:0.5,JTo-J8o,T9o-T8o,98o,97o:0.4,87o:0.5,76o:0.3"
+  },
+  {
+   "id": "rfi-sb",
+   "kind": "rfi",
+   "hero": "SB",
+   "open": 3,
+   "r": "22+,AKs-A2s,KQs-K4s,K3s:0.5,K2s:0.4,QJs-Q6s,Q5s:0.5,JTs-J7s,J6s:0.4,T9s-T7s,98s-97s,96s:0.3,87s-86s,76s-75s,65s,64s:0.3,54s,53s:0.2,AKo-A8o,A7o:0.7,A6o:0.5,A5o:0.8,A4o:0.5,A3o:0.3,A2o:0.3,KQo-KTo,K9o:0.7,K8o:0.3,QJo-QTo,Q9o:0.6,JTo,J9o:0.4,T9o:0.5,98o:0.2"
+  },
+  {
+   "id": "bb-utg",
+   "kind": "vs_open",
+   "hero": "BB",
+   "opener": "UTG",
+   "open": 2.5,
+   "three": 11,
+   "r": "QQ+,JJ:0.7,TT:0.3,AKs,AQs,AJs:0.4,A5s,A4s:0.8,A3s:0.5,KQs:0.4,AKo,AQo:0.6,76s:0.2,65s:0.2",
+   "c": "JJ:0.3,TT:0.7,99-22,AJs:0.6,ATs-A6s,A3s:0.5,A2s:0.8,KQs:0.6,KJs-K9s,K8s:0.6,K7s:0.2,QJs-Q9s,Q8s:0.5,JTs-J9s,J8s:0.5,T9s-T8s,T7s:0.2,98s-97s,87s-86s,76s,75s:0.3,65s,64s:0.3,54s,53s:0.2,43s:0.2,AQo:0.4,AJo,ATo:0.7,A9o:0.2,KQo,KJo:0.8,KTo:0.4,QJo:0.6,QTo:0.3,JTo:0.4"
+  },
+  {
+   "id": "bb-hj",
+   "kind": "vs_open",
+   "hero": "BB",
+   "opener": "HJ",
+   "open": 2.5,
+   "three": 11,
+   "r": "QQ+,JJ:0.8,TT:0.5,99:0.1,AKs,AQs,AJs:0.6,ATs:0.2,A5s,A4s:0.8,A3s:0.5,A2s:0.2,KQs:0.4,AKo,AQo:0.7,AJo:0.1,76s:0.2,65s:0.3,54s:0.2",
+   "c": "TT:0.5,99:0.9,88-22,AJs:0.4,ATs:0.8,A9s-A6s,A3s:0.5,A2s:0.8,KQs:0.6,KJs-K8s,K7s:0.5,K6s:0.2,QJs-Q8s,Q7s:0.2,JTs-J8s,J7s:0.2,T9s-T8s,T7s:0.3,98s-97s,96s:0.2,87s-86s,76s-75s,65s-64s,54s-53s,43s:0.3,AQo:0.3,AJo:0.9,ATo,A9o:0.3,KQo,KJo,KTo:0.6,QJo,QTo:0.5,JTo:0.6,T9o:0.2"
+  },
+  {
+   "id": "bb-co",
+   "kind": "vs_open",
+   "hero": "BB",
+   "opener": "CO",
+   "open": 2.5,
+   "three": 11,
+   "r": "TT+,99:0.5,AKs-AJs,ATs:0.4,A5s-A3s,A2s:0.5,KQs:0.6,KJs:0.1,87s:0.2,76s:0.4,65s:0.4,54s:0.4,AKo,AQo:0.8,AJo:0.3,KQo:0.2",
+   "c": "99:0.5,88-22,ATs:0.6,A9s-A6s,A2s:0.5,KQs:0.4,KJs-K6s,K5s:0.4,K4s:0.2,QJs-Q7s,Q6s:0.3,JTs-J7s,J6s:0.2,T9s-T7s,T6s:0.2,98s-96s,87s-85s,76s-74s,65s-64s,54s-53s,43s:0.5,AQo:0.2,AJo:0.7,ATo,A9o,A8o:0.4,A7o:0.2,KQo:0.8,KJo,KTo,K9o:0.5,QJo,QTo:0.9,Q9o:0.3,JTo,J9o:0.4,T9o:0.5,98o:0.2"
+  },
+  {
+   "id": "bb-btn",
+   "kind": "vs_open",
+   "hero": "BB",
+   "opener": "BTN",
+   "open": 2.5,
+   "three": 11,
+   "r": "TT+,99:0.8,88:0.4,77:0.2,AKs-AJs,ATs:0.7,A9s:0.3,A5s-A2s,KQs,KJs:0.5,KTs:0.5,K9s:0.3,K8s:0.2,QJs:0.3,QTs:0.3,Q9s:0.2,J9s:0.3,T9s:0.5,T8s:0.2,98s:0.5,97s:0.2,87s:0.6,86s:0.2,76s:0.6,75s:0.2,65s:0.6,64s:0.2,54s:0.6,53s:0.3,AKo-AQo,AJo:0.8,ATo:0.3,KQo:0.7,KJo:0.2",
+   "c": "88:0.6,77:0.8,66-22,ATs:0.3,A9s:0.7,A8s-A6s,KJs:0.5,KTs:0.5,K9s:0.7,K8s-K5s,K4s:0.5,K3s:0.4,K2s:0.3,QJs:0.7,QTs:0.7,Q9s:0.8,Q8s-Q6s,Q5s:0.4,JTs,J9s:0.7,J8s-J6s,J5s:0.3,T9s:0.5,T8s:0.8,T7s-T6s,T5s:0.2,98s:0.5,97s:0.8,96s,95s:0.3,87s:0.4,86s:0.8,85s:0.5,76s:0.4,75s:0.8,74s:0.4,65s:0.4,64s:0.8,63s:0.2,54s:0.4,53s:0.7,43s:0.5,AJo:0.2,ATo:0.7,A9o,A8o:0.9,A7o:0.7,A6o:0.4,A5o:0.6,A4o:0.4,A3o:0.3,A2o:0.2,KQo:0.3,KJo,KTo,K9o:0.8,K8o:0.4,K7o:0.3,QJo,QTo,Q9o:0.7,Q8o:0.3,JTo,J9o:0.8,J8o:0.3,T9o,T8o:0.7,98o:0.7,97o:0.3,87o:0.6,76o:0.4,65o:0.3,54o:0.15"
+  },
+  {
+   "id": "bb-sb",
+   "kind": "vs_open",
+   "hero": "BB",
+   "opener": "SB",
+   "open": 3,
+   "three": 11,
+   "r": "99+,88:0.4,AKs-ATs,A9s:0.5,A5s-A2s,KQs-KJs,KTs:0.4,QJs:0.4,87s:0.4,76s:0.5,65s:0.5,54s:0.5,AKo-AJo,ATo:0.6,KQo:0.8,KJo:0.3,QTs:0.2,J9s:0.2,T9s:0.3,98s:0.3",
+   "c": "88:0.6,77-22,A9s:0.5,A8s-A6s,KTs-K2s,QTs-Q3s,JTs-J4s,T9s-T5s,98s-95s,87s-85s,76s-74s,65s-63s,54s-53s,43s,ATo:0.4,A9o-A2o,KQo:0.2,KJo-K7o,QJo-Q8o,JTo-J8o,T9o-T7o,98o,97o,87o,76o,65o:0.7,54o:0.3"
+  },
+  {
+   "id": "btn-utg",
+   "kind": "vs_open",
+   "hero": "BTN",
+   "opener": "UTG",
+   "open": 2.5,
+   "three": 8,
+   "r": "QQ+,JJ:0.7,TT:0.2,AKs,AQs:0.7,AJs:0.2,A5s,A4s:0.7,A3s:0.3,KQs:0.3,AKo,AQo:0.4,76s:0.1",
+   "c": "JJ:0.3,TT:0.8,99-22,AQs:0.3,AJs:0.8,ATs-A8s,A7s-A6s:0.5,A3s:0.5,A2s:0.7,KQs:0.7,KJs-KTs,K9s:0.6,QJs-QTs,Q9s:0.4,JTs,J9s:0.6,T9s,T8s:0.3,98s,97s:0.2,87s,76s,65s,54s:0.8,AQo:0.6,AJo:0.5,ATo:0.2,KQo:0.7,KJo:0.3,QJo:0.2"
+  },
+  {
+   "id": "btn-co",
+   "kind": "vs_open",
+   "hero": "BTN",
+   "opener": "CO",
+   "open": 2.5,
+   "three": 8,
+   "r": "JJ+,TT:0.7,99:0.2,AKs-AQs,AJs:0.7,ATs:0.3,A5s-A3s,A2s:0.7,KQs:0.5,KJs:0.1,QJs:0.1,87s:0.2,76s:0.3,65s:0.3,54s:0.3,AKo,AQo:0.8,AJo:0.2,KQo:0.2",
+   "c": "TT:0.3,99:0.8,88-22,AJs:0.3,ATs:0.7,A9s-A6s,KQs:0.5,KJs:0.9,KTs-K7s,K6s:0.5,QJs:0.9,QTs-Q8s,Q7s:0.3,JTs-J8s,J7s:0.3,T9s-T7s,98s-96s,87s-85s,76s-75s,65s-64s,54s,53s:0.3,AQo:0.2,AJo,ATo:0.6,A9o:0.2,KQo:0.8,KJo,KTo:0.5,QJo,QTo:0.4,JTo:0.4"
+  },
+  {
+   "id": "co-utg",
+   "kind": "vs_open",
+   "hero": "CO",
+   "opener": "UTG",
+   "open": 2.5,
+   "three": 8,
+   "r": "QQ+,JJ:0.6,TT:0.1,AKs,AQs:0.6,A5s,A4s:0.5,KQs:0.2,AKo,AQo:0.3",
+   "c": "JJ:0.4,TT:0.9,99-66,55-22:0.8,AQs:0.4,AJs-ATs,A9s:0.6,A3s-A2s:0.4,KQs:0.8,KJs:0.8,KTs:0.6,K9s:0.2,QJs:0.8,QTs:0.5,JTs:0.8,T9s:0.6,98s:0.4,87s:0.2,AQo:0.5,AJo:0.1,KQo:0.4"
+  },
+  {
+   "id": "co-hj",
+   "kind": "vs_open",
+   "hero": "CO",
+   "opener": "HJ",
+   "open": 2.5,
+   "three": 8,
+   "r": "QQ+,JJ:0.7,TT:0.3,AKs,AQs:0.7,AJs:0.1,A5s,A4s:0.7,A3s:0.3,KQs:0.3,AKo,AQo:0.4",
+   "c": "JJ:0.3,TT:0.7,99-55,44-22:0.7,AQs:0.3,AJs-ATs,A9s:0.5,A8s:0.2,A3s-A2s:0.4,KQs:0.7,KJs-KTs,K9s:0.4,QJs-QTs,Q9s:0.2,JTs,J9s:0.3,T9s,98s:0.6,87s:0.4,76s:0.2,AQo:0.6,AJo:0.3,KQo:0.6,KJo:0.1"
+  },
+  {
+   "id": "hj-utg",
+   "kind": "vs_open",
+   "hero": "HJ",
+   "opener": "UTG",
+   "open": 2.5,
+   "three": 8,
+   "r": "QQ+,JJ:0.4,AKs,AQs:0.4,A5s,A4s:0.4,KQs:0.1,AKo,AQo:0.2",
+   "c": "JJ:0.6,TT-77,66-22:0.6,AQs:0.6,AJs-ATs,A9s:0.3,KQs:0.8,KJs:0.6,KTs:0.2,QJs:0.5,QTs:0.2,JTs:0.5,T9s:0.4,98s:0.2,AQo:0.5,KQo:0.2"
+  },
+  {
+   "id": "sb-utg",
+   "kind": "vs_open",
+   "hero": "SB",
+   "opener": "UTG",
+   "open": 2.5,
+   "three": 11,
+   "r": "QQ+,JJ:0.6,AKs,AQs:0.3,A5s,A4s:0.5,KQs:0.1,AKo,AQo:0.1",
+   "c": "JJ:0.4,TT:0.9,99-66,55-22:0.3,AQs:0.6,AJs:0.5,KQs:0.7,AQo:0.2"
+  },
+  {
+   "id": "sb-co",
+   "kind": "vs_open",
+   "hero": "SB",
+   "opener": "CO",
+   "open": 2.5,
+   "three": 10.5,
+   "r": "JJ+,TT:0.7,99:0.1,AKs-AQs,AJs:0.6,ATs:0.2,A5s-A3s,A2s:0.5,KQs:0.5,76s:0.2,65s:0.2,AKo,AQo:0.8,AJo:0.2,KQo:0.2",
+   "c": "TT:0.3,99:0.8,88-66,55-22:0.5,AJs:0.4,ATs-A8s:0.7,KQs:0.5,KJs:0.7,KTs:0.5,QJs:0.7,QTs:0.3,JTs:0.7,T9s:0.4,98s:0.2,AQo:0.2,KQo:0.2"
+  },
+  {
+   "id": "sb-btn",
+   "kind": "vs_open",
+   "hero": "SB",
+   "opener": "BTN",
+   "open": 2.5,
+   "three": 10.5,
+   "r": "99+,88:0.4,AKs-ATs,A9s:0.5,A5s-A2s,KQs,KJs:0.6,KTs:0.3,QJs:0.3,JTs:0.1,T9s:0.2,98s:0.3,87s:0.4,76s:0.5,65s:0.5,54s:0.5,AKo-AQo,AJo:0.8,ATo:0.2,KQo:0.7,KJo:0.2",
+   "c": "88:0.6,77-44,33-22:0.7,A9s:0.5,A8s-A6s,KTs:0.7,K9s:0.8,K8s:0.4,QJs:0.7,QTs:0.8,Q9s:0.5,JTs:0.9,J9s:0.7,T9s:0.8,T8s:0.4,98s:0.7,97s:0.3,87s:0.6,76s:0.5,65s:0.4,54s:0.3,AJo:0.2,ATo:0.5,A9o:0.2,KQo:0.3,KJo:0.4,QJo:0.4"
+  },
+  {
+   "id": "btn-v-bb3",
+   "kind": "vs_3bet",
+   "hero": "BTN",
+   "villain": "BB",
+   "open": 2.5,
+   "three": 11,
+   "four": 25,
+   "r": "QQ+,JJ:0.4,TT:0.1,AKs,AQs:0.5,A5s-A4s,A3s:0.5,A2s:0.3,KQs:0.1,65s:0.2,AKo,AQo:0.2",
+   "c": "JJ:0.6,TT:0.9,99-22,AQs:0.5,AJs-A9s,A8s-A6s:0.7,A3s:0.5,A2s:0.7,KQs:0.9,KJs-K9s,K8s:0.5,QJs-Q9s,Q8s:0.3,JTs-J9s,J8s:0.3,T9s-T8s,98s-97s,87s-86s,76s,75s:0.3,65s,54s:0.7,AKo:0.2,AQo:0.8,AJo:0.7,ATo:0.3,KQo:0.9,KJo:0.5,QJo:0.3"
+  },
+  {
+   "id": "btn-v-sb3",
+   "kind": "vs_3bet",
+   "hero": "BTN",
+   "villain": "SB",
+   "open": 2.5,
+   "three": 10.5,
+   "four": 24,
+   "r": "QQ+,JJ:0.3,AKs,AQs:0.3,A5s-A4s,A3s:0.4,AKo:0.9,AQo:0.1",
+   "c": "JJ:0.7,TT-22,AQs:0.7,AJs-A6s,A3s:0.5,A2s:0.8,KQs,KJs-K8s,K7s:0.5,QJs-Q9s,Q8s:0.3,JTs-J8s,T9s-T8s,98s-97s,87s-86s,76s-75s,65s,54s,AKo:0.1,AQo,AJo,ATo:0.5,KQo,KJo:0.7,KTo:0.3,QJo:0.5,JTo:0.2"
+  },
+  {
+   "id": "co-v-btn3",
+   "kind": "vs_3bet",
+   "hero": "CO",
+   "villain": "BTN",
+   "open": 2.5,
+   "three": 8,
+   "four": 20,
+   "r": "QQ+,JJ:0.4,AKs,AQs:0.3,A5s-A4s:0.8,A3s:0.3,AKo:0.8,AQo:0.1",
+   "c": "JJ:0.6,TT-66,55-22:0.7,AQs:0.7,AJs-ATs,A9s:0.5,A3s-A2s:0.4,KQs,KJs:0.8,KTs:0.4,QJs:0.7,QTs:0.3,JTs:0.7,T9s:0.5,98s:0.4,87s:0.2,AKo:0.2,AQo:0.6,AJo:0.1,KQo:0.3"
+  },
+  {
+   "id": "co-v-bb3",
+   "kind": "vs_3bet",
+   "hero": "CO",
+   "villain": "BB",
+   "open": 2.5,
+   "three": 11,
+   "four": 25,
+   "r": "QQ+,JJ:0.3,AKs,AQs:0.3,A5s-A4s,A3s:0.3,AKo:0.9,AQo:0.1",
+   "c": "JJ:0.7,TT-55,44-22:0.8,AQs:0.7,AJs-A8s,A7s-A6s:0.5,A3s:0.5,A2s:0.8,KQs,KJs-K9s,K8s:0.3,QJs-Q9s,JTs-J9s,T9s,98s,87s,76s:0.7,65s:0.5,54s:0.3,AKo:0.1,AQo:0.8,AJo:0.4,ATo:0.1,KQo:0.7,KJo:0.2,QJo:0.1"
+  },
+  {
+   "id": "utg-v-bb3",
+   "kind": "vs_3bet",
+   "hero": "UTG",
+   "villain": "BB",
+   "open": 2.5,
+   "three": 11,
+   "four": 26,
+   "r": "QQ+,JJ:0.2,AKs,A5s:0.7,A4s:0.5,AKo:0.8",
+   "c": "JJ:0.8,TT-77,66-44:0.7,33-22:0.3,AQs,AJs:0.9,ATs:0.4,KQs,KJs:0.6,KTs:0.2,QJs:0.5,JTs:0.6,T9s:0.5,98s:0.2,AKo:0.2,AQo:0.7,KQo:0.1"
+  },
+  {
+   "id": "sb-v-bb3",
+   "kind": "vs_3bet",
+   "hero": "SB",
+   "villain": "BB",
+   "open": 3,
+   "three": 12,
+   "four": 25,
+   "r": "QQ+,JJ:0.3,AKs,AQs:0.2,A5s-A4s,A3s:0.3,AKo:0.8,AQo:0.1",
+   "c": "JJ:0.7,TT-66,55-22:0.7,AQs:0.8,AJs-ATs,A9s:0.4,A3s:0.4,A2s:0.7,KQs,KJs:0.8,KTs:0.4,QJs:0.6,QTs:0.3,JTs:0.7,T9s:0.5,98s:0.3,87s:0.3,AKo:0.2,AQo:0.6,KQo:0.2"
+  }
+ ]
+}
